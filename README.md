@@ -27,10 +27,23 @@ Disk Scheduling Simulator is a C-based project developed for the Operating Syste
 - Build Tool: Make
 
 ## Project Structure
-- `disk_scheduling.c` – Main source code
-- `Makefile` – Build instructions
-- `test.txt` – Test input file
-- `examples/` – Example test cases
+Disk-Scheduling-Simulator/
+│
+├── disk_scheduling.c
+├── Makefile
+├── test.txt
+├── test1.txt
+├── test2.txt
+├── test3.txt
+├── test4.txt
+├── test5.txt
+├── test6.txt
+├── test7.txt
+├── test8.txt
+├── test9.txt
+├── test10.txt
+├── README.md
+└── TESTING.md
 
 ## How to Compile and Run
 
